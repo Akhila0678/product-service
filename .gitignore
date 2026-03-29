@@ -1,0 +1,35 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+product-service
+server
+
+# Test binary
+*.test
+*.out
+
+# Dependencies
+vendor/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Kubernetes secrets
+*-secret.yaml
+secrets/
+
+# GCP credentials
+*.json
+gcp-*.key
+service-account*.json
